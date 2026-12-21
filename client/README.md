@@ -111,4 +111,6 @@ npm run dev
 
 The frontend provides a simple and responsive interface that helps users access women's support information and allows administrators to manage resources.
 
-Main project folder-la README.md create panni project introduction, objectives and technologies used add pannunga.
+Main project folder-la README.md create panni project introduction, objectives and technologies used added.
+
+Women Support & Awareness Portal is a MERN Stack capstone project that provides information about women's rights, government schemes, helplines and support organizations with secure admin resource management.
